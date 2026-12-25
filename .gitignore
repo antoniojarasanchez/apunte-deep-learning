@@ -3,6 +3,7 @@
 *.fls
 *.fdb_latexmk
 *.synctex.gz
+*.synctex(busy)
 *.out
 *.toc
 *.lof
@@ -18,4 +19,4 @@
 *~
 .vscode/
 .idea/
-sources/
+/compilacion/
